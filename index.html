@@ -1,0 +1,453 @@
+100 razones para mi nelo
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>100 razones para Angelo ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'DM Sans', sans-serif;
+  color: #762c45;
+  background:
+    radial-gradient(circle at 15% 15%, #f2dce2 0 2px, transparent 3px),
+    radial-gradient(circle at 85% 30%, #e8c5ce 0 2px, transparent 3px),
+    #f8ede7;
+  text-align: center;
+  padding: 28px 16px 45px;
+}
+
+main {
+  width: min(100%, 520px);
+  margin: auto;
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #a16b7c;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 8vw, 46px);
+  line-height: 1.12;
+  margin: 12px 0 8px;
+}
+
+.subtitle {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: #986879;
+  font-size: 17px;
+  margin: 0 auto 10px;
+}
+
+.names {
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin: 18px 0 5px;
+}
+
+.jar-wrap {
+  position: relative;
+  width: min(100%, 330px);
+  margin: 5px auto 8px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.jar-wrap svg { width: 100%; overflow: visible; }
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.instructions {
+  font-size: 14px;
+  color: #946879;
+  line-height: 1.6;
+  margin: 0 auto 18px;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  transition: transform .2s, filter .2s;
+}
+
+button:hover { transform: translateY(-2px); filter: brightness(1.05); }
+button:active { transform: scale(.98); }
+
+.draw {
+  background: #762c45;
+  color: white;
+  padding: 16px 27px;
+  border-radius: 40px;
+  font-size: 15px;
+  box-shadow: 0 8px 20px #762c4530;
+}
+
+.progress {
+  margin: 22px auto 0;
+  color: #986879;
+  font-size: 12px;
+}
+
+.track {
+  width: min(230px, 75%);
+  height: 6px;
+  background: #ead4d9;
+  border-radius: 10px;
+  margin: 9px auto;
+  overflow: hidden;
+}
+
+#bar {
+  height: 100%;
+  width: 0%;
+  background: #9c526b;
+  border-radius: inherit;
+  transition: width .3s;
+}
+
+.heart-card {
+  display: none;
+  background: #fffaf7;
+  border: 1px solid #e8cbd1;
+  border-radius: 24px;
+  padding: 30px 22px;
+  margin: 24px auto 0;
+  box-shadow: 0 12px 35px #762c4515;
+  animation: appear .35s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(12px) scale(.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.heart-icon { font-size: 38px; }
+
+.number {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #b17c8c;
+  margin: 12px 0;
+}
+
+#reason {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(21px, 5vw, 27px);
+  line-height: 1.5;
+  color: #762c45;
+  margin: 8px 0 20px;
+}
+
+.again {
+  background: #ead4d9;
+  color: #762c45;
+  border-radius: 30px;
+  padding: 12px 20px;
+  font-size: 13px;
+}
+
+.final {
+  display: none;
+  background: #fffaf7;
+  border: 1px solid #e8cbd1;
+  border-radius: 24px;
+  padding: 30px 23px;
+  margin-top: 24px;
+  line-height: 1.8;
+  box-shadow: 0 12px 35px #762c4515;
+}
+
+.final h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+}
+
+.final p {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+}
+
+.signature {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 22px;
+  margin-top: 20px;
+}
+
+footer {
+  color: #b17c8c;
+  font-size: 11px;
+  margin-top: 35px;
+  letter-spacing: 1px;
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Un regalito hecho con amor</div>
+  <h1>100 razones<br>por las que te amo</h1>
+  <p class="subtitle">Un corazón, un motivo, tú y yo.</p>
+  <div class="names">SAM ♡ ANGELO</div>
+
+  <div class="jar-wrap">
+    <svg viewBox="0 0 330 300" role="img" aria-label="Frasco de cristal con corazones de papel y un lazo color vino">
+      <defs>
+        <linearGradient id="glass" x1="0" x2="1">
+          <stop offset="0" stop-color="#fff" stop-opacity=".8"/>
+          <stop offset=".5" stop-color="#fff" stop-opacity=".18"/>
+          <stop offset="1" stop-color="#fff" stop-opacity=".7"/>
+        </linearGradient>
+        <clipPath id="inside">
+          <path d="M75 85 Q75 73 91 73 H239 Q255 73 255 85 L268 245 Q268 263 249 263 H81 Q62 263 62 245 Z"/>
+        </clipPath>
+      </defs>
+
+      <!-- tapa -->
+      <rect x="82" y="52" width="166" height="28" rx="8"
+        fill="#d9b7bf" stroke="#9e6879" stroke-width="2"/>
+      <path d="M90 59 H240 M90 67 H240" stroke="#f8e9eb" stroke-width="3"/>
+
+      <!-- lazo -->
+      <path d="M165 55 C125 15 85 34 111 57 C126 69 148 65 165 55"
+        fill="#762c45" stroke="#5d1d34" stroke-width="2"/>
+      <path d="M165 55 C205 15 245 34 219 57 C204 69 182 65 165 55"
+        fill="#8f4059" stroke="#5d1d34" stroke-width="2"/>
+      <path d="M165 51 C145 78 145 100 159 108 L174 108 C187 89 184 69 165 51"
+        fill="#762c45" stroke="#5d1d34" stroke-width="2"/>
+      <circle cx="165" cy="55" r="10" fill="#b8798d"/>
+
+      <!-- cuerpo -->
+      <path d="M75 85 Q75 73 91 73 H239 Q255 73 255 85 L268 245 Q268 263 249 263 H81 Q62 263 62 245 Z"
+        fill="url(#glass)" stroke="#b9959e" stroke-width="3"/>
+
+      <g clip-path="url(#inside)">
+        <path d="M60 160 Q110 135 155 160 T270 155 V275 H60Z"
+          fill="#f1d8df" opacity=".55"/>
+        <g font-size="29">
+          <text x="90" y="143">💗</text>
+          <text x="145" y="125">🤍</text>
+          <text x="193" y="153">💕</text>
+          <text x="112" y="194">💌</text>
+          <text x="174" y="205">💗</text>
+          <text x="218" y="220">🤍</text>
+          <text x="145" y="245">💕</text>
+          <text x="83" y="235">🤍</text>
+          <text x="200" y="115">💗</text>
+        </g>
+      </g>
+      <path d="M82 91 Q76 150 82 239" stroke="#fff" stroke-width="7"
+        opacity=".65" fill="none" stroke-linecap="round"/>
+      <path d="M245 100 Q253 177 249 238" stroke="#fff" stroke-width="4"
+        opacity=".7" fill="none" stroke-linecap="round"/>
+      <path d="M83 263 Q165 275 248 263" stroke="#b9959e"
+        stroke-width="2" fill="none"/>
+      <text x="165" y="180" text-anchor="middle" font-size="12"
+        fill="#9b5b70" font-family="Georgia" font-style="italic">para ti ♡</text>
+    </svg>
+  </div>
+
+  <p class="instructions">
+    Dentro de este frasquito hay 100 pedacitos de mi amor.<br>
+    Toca el botón y descubre uno al azar.
+  </p>
+
+  <button class="draw" id="drawButton" onclick="drawReason()">
+    Sacar un corazoncito ♡
+  </button>
+
+  <div class="progress">
+    <span id="count">0</span> de 100 corazoncitos descubiertos
+    <div class="track"><div id="bar"></div></div>
+  </div>
+
+  <section class="heart-card" id="heartCard" aria-live="polite">
+    <div class="heart-icon">💗</div>
+    <div class="number" id="number"></div>
+    <p id="reason"></p>
+    <button class="again" onclick="drawReason()">Sacar otro corazón ♡</button>
+  </section>
+
+  <section class="final" id="finalCard">
+    <div style="font-size:42px">💌</div>
+    <h2>Mis 100 razones...</h2>
+    <p>
+      Angelo, si has llegado hasta aquí, quiero que sepas que estas
+      100 razones son solo una pequeña parte de todo lo que siento
+      por ti. Podría escribir mil más y aun así me faltarían palabras
+      para explicarte cuánto te quiero.
+    </p>
+    <p>
+      Aunque haya kilómetros entre nosotros, hay algo que siempre
+      quiero que tengas claro: eres alguien muy especial para mí
+      y me hace ilusión todo lo que todavía nos queda por vivir.
+    </p>
+    <div class="signature">Te quiero muchísimo. ♡<br>Sam</div>
+  </section>
+
+  <footer>HECHO CON AMOR, PARA MI NELO· 28.11.2025</footer>
+</main>
+
+<script>
+const reasons = [
+"Porque tu existencia se ha convertido en una parte muy bonita de mi vida.",
+"Porque me haces sonreír incluso cuando no me lo espero.",
+"Porque me encanta poder llamarte mi amor.",
+"Porque entre tantas personas, mi corazón te eligió a ti.",
+"Porque me gusta saber cómo ha ido tu día.",
+"Porque me importan tus pequeños detalles.",
+"Porque quiero conocer cada versión de ti.",
+"Porque me haces ilusión, incluso en los días normales.",
+"Porque me encanta imaginar nuestro futuro juntos.",
+"Porque quiero seguir creando recuerdos contigo.",
+"Porque la distancia no hace que dejes de importarme.",
+"Porque me gusta sentir que tengo a alguien especial al otro lado de la pantalla.",
+"Porque tus mensajes pueden cambiar mi humor.",
+"Porque me encanta cuando compartimos tonterías.",
+"Porque quiero ser parte de tus alegrías.",
+"Porque también quiero acompañarte en tus días difíciles.",
+"Porque me gusta preocuparme por ti.",
+"Porque me nace preguntarte cómo estás.",
+"Porque me encanta tenerte en mis pensamientos.",
+"Porque eres tú, y eso ya significa muchísimo para mí.",
+"Porque me gusta la forma en que llegaste a mi vida.",
+"Porque contigo puedo compartir mis ocurrencias.",
+"Porque me encanta cuando me haces reír.",
+"Porque quiero conocer tus sueños.",
+"Porque quiero celebrar tus logros contigo.",
+"Porque me importa lo que sientes.",
+"Porque quiero escucharte incluso cuando no sepas cómo explicar lo que te pasa.",
+"Porque me gusta aprender cosas de ti.",
+"Porque me encanta cuando encontramos algo de lo que hablar durante horas.",
+"Porque quiero seguir descubriendo tus gustos.",
+"Porque me haces sentir mariposas de una forma muy bonita.",
+"Porque me gusta pensar que somos un equipo.",
+"Porque quiero que siempre puedas contar conmigo.",
+"Porque me encanta imaginar el día en que podamos abrazarnos sin despedidas.",
+"Porque quiero compartir contigo momentos sencillos.",
+"Porque sueño con nuestras pequeñas aventuras.",
+"Porque quiero conocer más lugares a tu lado.",
+"Porque me gustaría compartir contigo mañanas tranquilas.",
+"Porque me ilusiona pensar en nuestras futuras citas.",
+"Porque quiero guardar muchísimas fotos contigo.",
+"Porque me encanta cuando eres cariñoso conmigo.",
+"Porque tus palabras se quedan conmigo.",
+"Porque me gusta cuando me haces sentir querida.",
+"Porque adoro esos momentos en los que nos entendemos con una mirada, aunque sea por pantalla.",
+"Porque me encanta tener nuestras propias bromas.",
+"Porque me gusta que tengamos nuestra pequeña historia.",
+"Porque quiero seguir construyéndola contigo.",
+"Porque cada día podemos aprender algo nuevo del otro.",
+"Porque me gusta que seas parte de mis planes.",
+"Porque me hace feliz pensar en ti.",
+"Porque quiero que sepas lo importante que eres para mí.",
+"Porque me encanta dedicarte canciones.",
+"Porque algunas canciones ya me hacen pensar en nosotros.",
+"Porque me gusta guardar cositas que me recuerdan a ti.",
+"Porque disfruto preparando detalles para sorprenderte.",
+"Porque me hace ilusión hacerte regalos, aunque sean pequeñitos.",
+"Porque quiero que sientas todo el cariño que pongo en ellos.",
+"Porque me encanta tener una persona a quien contarle mis cosas.",
+"Porque quiero conocer tus historias favoritas.",
+"Porque me interesa saber qué te hace feliz.",
+"Porque me gusta descubrir qué cosas te emocionan.",
+"Porque quiero apoyarte en tus metas.",
+"Porque deseo que nunca dejes de creer en ti.",
+"Porque me gustaría verte cumplir tus sueños.",
+"Porque quiero ser una de las personas que te aplaudan cuando lo consigas.",
+"Porque me gusta imaginar un abrazo tuyo después de un día largo.",
+"Porque quiero compartir risas contigo en persona.",
+"Porque me ilusiona poder tomarte de la mano.",
+"Porque quiero mirarte y no tener que despedirme por una pantalla.",
+"Porque cada kilómetro me recuerda cuánto deseo verte.",
+"Porque quiero que tengamos tiempo para nosotros.",
+"Porque me encanta imaginar una cita sencilla contigo.",
+"Porque me gustaría cocinar algo juntos.",
+"Porque quiero descubrir cómo son nuestras rutinas compartidas.",
+"Porque me hace ilusión conocer más de tu mundo.",
+"Porque quiero que conozcas cada vez más del mío.",
+"Porque me encanta que podamos ser parte de la vida del otro.",
+"Porque quiero seguir aprendiendo a quererte mejor.",
+"Porque no necesito que todo sea perfecto para valorar lo nuestro.",
+"Porque me importan los detalles pequeños.",
+"Porque me gusta cuando me cuentas algo que te entusiasma.",
+"Porque quiero celebrar nuestros aniversarios y muchos días más.",
+"Porque me emociona pensar en todo lo que nos queda por vivir.",
+"Porque quiero seguir eligiéndote con cariño.",
+"Porque me encanta poder decir que tengo a alguien especial.",
+"Porque me gusta imaginarte sonriendo al leer esto.",
+"Porque espero que nunca dudes de lo mucho que te aprecio.",
+"Porque quiero que te sientas acompañado.",
+"Porque deseo que tengas días bonitos.",
+"Porque quiero darte motivos para sonreír.",
+"Porque me gusta que seas parte de mis pensamientos antes de dormir.",
+"Porque me encanta despertar y tener un mensajito tuyo.",
+"Porque quiero compartir contigo mis buenas noticias.",
+"Porque también quiero poder contarte mis días raros.",
+"Porque me gusta que podamos seguir conociéndonos.",
+"Porque quiero que lo nuestro tenga muchos capítulos más.",
+"Porque hay cosas que solo tienen sentido cuando pienso en compartirlas contigo.",
+"Porque eres una persona a la que quiero cuidar.",
+"Porque me hace feliz tenerte en mi vida.",
+"Porque, de entre tantas razones, siempre encuentro una nueva para quererte.",
+"Porque si volviera a escribir estas 100 razones, volvería a pensar en ti."
+];
+
+let remaining = [];
+let revealed = 0;
+
+function drawReason() {
+  if (remaining.length === 0) {
+    showFinal();
+    return;
+  }
+
+  const randomIndex = Math.floor(Math.random() * remaining.length);
+  const reasonIndex = remaining.splice(randomIndex, 1)[0];
+  revealed++;
+
+  document.getElementById("number").textContent =
+    "RAZÓN Nº " + revealed;
+  document.getElementById("reason").textContent = reasons[reasonIndex];
+  document.getElementById("count").textContent = revealed;
+  document.getElementById("bar").style.width = revealed + "%";
+
+  const card = document.getElementById("heartCard");
+  card.style.display = "block";
+  card.style.animation = "none";
+  void card.offsetWidth;
+  card.style.animation = "appear .35s ease";
+
+  if (remaining.length === 0) {
+    document.getElementById("drawButton").textContent =
+      "Descubrir mi última razón ♡";
+  }
+}
+
+function showFinal() {
+  document.getElementById("heartCard").style.display = "none";
+  document.getElementById("drawButton").style.display = "none";
+  document.getElementById("finalCard").style.display = "block";
+  document.getElementById("finalCard").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+remaining = reasons.map((_, index) => index);
+</script>
+</body>
+</html>
